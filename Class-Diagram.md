@@ -5,29 +5,29 @@
         <th colspan="2">GUIA</th>
     </tr>
     <tr>
-        <th colspan="2"><a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/_new#diagrama">1. Diagrama</a></th>
+        <th colspan="2"><a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/Class-Diagram#diagrama">1. Diagrama</a></th>
     </tr>
     <tr>
         <td><b>Diagrama</b></td>
         <td>Relacionamento entra cada uma das classes.</td>
     </tr>
     <tr>
-        <th colspan="2"><a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/_new#dicion%C3%A1rio">2. Dicionário</a></th>
+        <th colspan="2"><a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/Class-Diagram#dicion%C3%A1rio">2. Dicionário</a></th>
     </tr>
     <tr>
         <th>Classe</th>
         <th>Objetivo</th>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/_new#classe-particle">Particle</a></td>
+        <td> <a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/Class-Diagram#classe-particle">Particle</a></td>
         <td>Cria cada partícula usada no programa.</td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/_new#classe-gamescene">GameScene</a></td>
+        <td> <a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/Class-Diagram#classe-gamescene">GameScene</a></td>
         <td>Cena e toda a lógica do jogo.</td>
     </tr>
     <tr>
-        <td> <a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/_new#classe-gameviewcontroller">GameViewController</a></td>
+        <td> <a href="https://github.com/Gui25Reis/Swift-Student-Challenge-2021/wiki/Class-Diagram#classe-gameviewcontroller">GameViewController</a></td>
         <td>Controle da cena.</td>
     </tr>
 </table>
